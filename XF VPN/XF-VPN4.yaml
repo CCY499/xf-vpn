@@ -1,0 +1,103 @@
+proxies:
+- name: VLESS 节点1
+  network: ws
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vless
+  uuid: xxxx-xxxx-xxxx-xxxx
+- name: VLESS 节点2
+  network: ws
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vless
+  uuid: xxxx-xxxx-xxxx-xxxx
+- name: VLESS 节点3
+  network: ws
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vless
+  uuid: xxxx-xxxx-xxxx-xxxx
+- name: VLESS 节点4
+  network: ws
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vless
+  uuid: xxxx-xxxx-xxxx-xxxx
+- name: VLESS 节点5
+  network: ws
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vless
+  uuid: xxxx-xxxx-xxxx-xxxx
+- name: VLESS 节点6
+  network: ws
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vless
+  uuid: xxxx-xxxx-xxxx-xxxx
+- name: VLESS 节点7
+  network: ws
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vless
+  uuid: xxxx-xxxx-xxxx-xxxx
+- name: VLESS 节点8
+  network: ws
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vless
+  uuid: xxxx-xxxx-xxxx-xxxx
+- name: VLESS 节点9
+  network: ws
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vless
+  uuid: xxxx-xxxx-xxxx-xxxx
+- name: VLESS 节点10
+  network: ws
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vless
+  uuid: xxxx-xxxx-xxxx-xxxx
+- name: VLESS 节点11
+  network: ws
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vless
+  uuid: xxxx-xxxx-xxxx-xxxx
+- name: VLESS 节点12
+  network: ws
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vless
+  uuid: xxxx-xxxx-xxxx-xxxx
+proxy-groups:
+- name: 🚀 节点选择
+  proxies:
+  - VLESS 节点1
+  - VLESS 节点2
+  - VLESS 节点3
+  - VLESS 节点4
+  - VLESS 节点5
+  - VLESS 节点6
+  - VLESS 节点7
+  - VLESS 节点8
+  - VLESS 节点9
+  - VLESS 节点10
+  - VLESS 节点11
+  - VLESS 节点12
+  type: select
+rules:
+- MATCH,🚀 节点选择

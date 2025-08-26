@@ -1,0 +1,52 @@
+proxies:
+- alterId: 0
+  cipher: auto
+  name: VMess 节点1
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vmess
+  uuid: xxxx-xxxx-xxxx-xxxx
+- alterId: 0
+  cipher: auto
+  name: VMess 节点2
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vmess
+  uuid: xxxx-xxxx-xxxx-xxxx
+- alterId: 0
+  cipher: auto
+  name: VMess 节点3
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vmess
+  uuid: xxxx-xxxx-xxxx-xxxx
+- alterId: 0
+  cipher: auto
+  name: VMess 节点4
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vmess
+  uuid: xxxx-xxxx-xxxx-xxxx
+- alterId: 0
+  cipher: auto
+  name: VMess 节点5
+  port: 443
+  server: your.server.com
+  tls: true
+  type: vmess
+  uuid: xxxx-xxxx-xxxx-xxxx
+proxy-groups:
+- name: 🚀 节点选择
+  proxies:
+  - VMess 节点1
+  - VMess 节点2
+  - VMess 节点3
+  - VMess 节点4
+  - VMess 节点5
+  type: select
+rules:
+- MATCH,🚀 节点选择
